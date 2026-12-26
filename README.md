@@ -30,10 +30,6 @@ Choose **I just want to track sales** to hide the invoice and stock pages, and o
 
 Next.js, React, TypeScript, Tailwind CSS, Firebase, pdf.js, Tesseract.js and jsPDF. Hosted on Vercel.
 
-## About this repository
 
-This page introduces the project. The source code is kept in a private repository.
-
-VAT figures and forecasts in the app are estimates, not financial advice.
 
 © 2026 Marylex Tech Ltd. All rights reserved.
