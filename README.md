@@ -2,7 +2,7 @@
 
 A free web app for tracking sales and running a small business. By **Marylex Tech Ltd**.
 
-### [Open Sales Studio](https://YOUR-LINK-HERE)
+### [Open Sales Studio](https://sales-studio-tawny.vercel.app/)
 
 You can start without an account, or create one for free to save your records online.
 
